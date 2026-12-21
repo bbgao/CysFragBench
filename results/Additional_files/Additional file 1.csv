@@ -1,0 +1,14 @@
+flag,SMARTS_or_rule
+chloroacetamide,[Cl]-[CH2]-C(=O)N
+bromoacetamide,[Br]-[CH2]-C(=O)N
+iodoacetamide,[I]-[CH2]-C(=O)N
+acrylamide_family,[C;!a]=[C;!a]-C(=O)N
+propiolamide_family,[C]#[C]-C(=O)N
+unsaturated_ester,[C;!a]=[C;!a]-C(=O)O[#6]
+vinyl_sulfone_family,[C;!a]=[C;!a]-S(=O)(=O)[#6]
+maleimide,O=C1C=CC(=O)N1
+sulfonyl_fluoride,S(=O)(=O)F
+epoxide,[O;r3]1[C;r3][C;r3]1
+nitrile,[C]#N
+disulfide,[S;X2]-[S;X2]
+unassigned,No match to any preceding pattern

@@ -1,0 +1,6 @@
+fold,rows,hits,max_abs_gap,mean_abs_gap,matched_ids,shared_scaffolds
+0,5715707,4318,0.0,0.0,True,0
+1,5726037,3368,0.0,0.0,True,0
+2,5726560,3826,0.0,0.0,True,0
+3,5721138,5545,0.0,0.0,True,0
+4,5723876,4400,0.0,0.0,True,0

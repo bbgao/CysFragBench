@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="662.472pt" height="216pt" viewBox="0 0 662.472 216" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-21T03:56:50.369712</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 216 
+L 662.472 216 
+L 662.472 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 293.79193 32.4 
+L 303.152948 32.4 
+L 303.152948 41.76 
+L 293.79193 41.76 
+z
+" clip-path="url(#pe2683ab130)" style="fill: #21568a"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 434.92727 32.4 
+L 444.288287 32.4 
+L 444.288287 41.76 
+L 434.92727 41.76 
+z
+" clip-path="url(#pe2683ab130)" style="fill: #007865"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 12.961409 105.84 
+L 143.295574 105.84 
+L 143.295574 118.8 
+L 12.961409 118.8 
+z
+" clip-path="url(#pe2683ab130)" style="fill: #e9f0f4"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 12.961409 105.84 
+L 78.128491 105.84 
+L 78.128491 118.8 
+L 12.961409 118.8 
+z
+" clip-path="url(#pe2683ab130)" style="fill: #21568a"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 12.961409 129.6 
+L 143.295574 129.6 
+L 143.295574 142.56 
+L 12.961409 142.56 
+z
+" clip-path="url(#pe2683ab130)" style="fill: #e9f0f4"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 12.961409 129.6 
+L 91.297773 129.6 
+L 91.297773 142.56 
+L 12.961409 142.56 
+z
+" clip-path="url(#pe2683ab130)" style="fill: #007865"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 234.745513 105.84 
+L 365.079678 105.84 
+L 365.079678 118.8 
+L 234.745513 118.8 
+z
+" clip-path="url(#pe2683ab130)" style="fill: #e9f0f4"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 234.745513 105.84 
+L 348.594849 105.84 
+L 348.594849 118.8 
+L 234.745513 118.8 
+z
+" clip-path="url(#pe2683ab130)" style="fill: #21568a"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 234.745513 129.6 
+L 365.079678 129.6 
+L 365.079678 142.56 
+L 234.745513 142.56 
+z
+" clip-path="url(#pe2683ab130)" style="fill: #e9f0f4"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 234.745513 129.6 
+L 354.106419 129.6 
+L 354.106419 142.56 
+L 234.745513 142.56 
+z
+" clip-path="url(#pe2683ab130)" style="fill: #007865"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 454.369383 105.84 
+L 559.500809 105.84 
+L 559.500809 118.8 
+L 454.369383 118.8 
+z
+" clip-path="url(#pe2683ab130)" style="fill: #e9f0f4"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 454.369383 105.84 
+L 529.463258 105.84 
+L 529.463258 118.8 
+L 454.369383 118.8 
+z
+" clip-path="url(#pe2683ab130)" style="fill: #21568a"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 454.369383 129.6 
+L 559.500809 129.6 
+L 559.500809 142.56 
+L 454.369383 142.56 
+z
+" clip-path="url(#pe2683ab130)" style="fill: #e9f0f4"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 454.369383 129.6 
+L 514.444483 129.6 
+L 514.444483 142.56 
+L 454.369383 142.56 
+z
+" clip-path="url(#pe2683ab130)" style="fill: #007865"/>
+   </g>
+   <g id="LineCollection_1">
+    <path d="M 12.961409 52.56 
+L 649.510591 52.56 
+" clip-path="url(#pe2683ab130)" style="fill: none; stroke: #c3d1dc; stroke-width: 0.9"/>
+   </g>
+   <g id="LineCollection_2">
+    <path d="M 219.62387 65.52 
+L 219.62387 174.24 
+" clip-path="url(#pe2683ab130)" style="fill: none; stroke: #d4dfe7; stroke-width: 0.9"/>
+    <path d="M 439.967817 65.52 
+L 439.967817 174.24 
+" clip-path="url(#pe2683ab130)" style="fill: none; stroke: #d4dfe7; stroke-width: 0.9"/>
+   </g>
+   <g id="LineCollection_3">
+    <path d="M 12.961409 178.56 
+L 649.510591 178.56 
+" clip-path="url(#pe2683ab130)" style="fill: none; stroke: #c3d1dc; stroke-width: 0.9"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 16.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132e48" x="12.961409" y="19.581312" transform="rotate(-0 12.961409 19.581312)">Does the cysteine change which five fragments to test?</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #556876" x="12.961409" y="39.479375" transform="rotate(-0 12.961409 39.479375)">28.6 million measurements across three screens</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #21568a" x="308.193496" y="39.5085" transform="rotate(-0 308.193496 39.5085)">Fragment + assay</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007865" x="449.328835" y="39.58975" transform="rotate(-0 449.328835 39.58975)">Add sequence window + ESM-2</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132e48" x="12.961409" y="74.729219" transform="rotate(-0 12.961409 74.729219)">Opposite preferences</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #556876" x="12.961409" y="91.319375" transform="rotate(-0 12.961409 91.319375)">23,390 fragment pair contexts</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #21568a" x="151.936513" y="115.4105" transform="rotate(-0 151.936513 115.4105)">50.0%</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007865" x="151.936513" y="139.1705" transform="rotate(-0 151.936513 139.1705)">60.1%</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #556876" x="12.961409" y="163.181406" transform="rotate(-0 12.961409 163.181406)">Direction-balanced accuracy</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132e48" x="234.745513" y="74.729219" transform="rotate(-0 234.745513 74.729219)">Top-five success</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #556876" x="234.745513" y="91.319375" transform="rotate(-0 234.745513 91.319375)">47,032 held-out groups</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #21568a" x="373.720617" y="115.4105" transform="rotate(-0 373.720617 115.4105)">5.241%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007865" x="373.720617" y="139.1705" transform="rotate(-0 373.720617 139.1705)">5.495%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #556876" x="234.745513" y="163.181406" transform="rotate(-0 234.745513 163.181406)">Groups with a hit in five picks</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132e48" x="454.369383" y="74.729219" transform="rotate(-0 454.369383 74.729219)">External screen</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #556876" x="454.369383" y="91.319375" transform="rotate(-0 454.369383 91.319375)">1,917 groups in Biggs et al.</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #21568a" x="568.141748" y="115.4105" transform="rotate(-0 568.141748 115.4105)">5 (0.261%)</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007865" x="568.141748" y="139.1705" transform="rotate(-0 568.141748 139.1705)">4 (0.209%)</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #556876" x="454.369383" y="163.181406" transform="rotate(-0 454.369383 163.181406)">Only 7 groups contained a strict hit</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e48" x="331.236" y="199.60675" transform="rotate(-0 331.236 199.60675)">Site features changed fragment rankings. Top-five success improved only in the development data.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe2683ab130">
+   <rect x="0" y="0" width="662.472" height="216"/>
+  </clipPath>
+ </defs>
+</svg>

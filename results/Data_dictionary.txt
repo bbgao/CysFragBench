@@ -1,0 +1,40 @@
+GUIDE TO THE SUPPORTING DATA
+
+Files and use
+The fourteen CSV files in Additional_files follow the numbering in the article. UTF-8 is used throughout. Analysis_record.json preserves the relevant settings, source identifiers, input hashes and links between the archived results. Run the following commands in the results directory to check the tables and generate Figures 1–3 and the graphical abstract.
+
+python check_tables.py
+python plot_figures.py
+
+The first program checks summary values and model identifiers. The second replaces figure exports with new copies. Neither needs the full prediction matrices.
+
+Data sources
+Gygi2021 corresponds to Kuljanin et al. 2021.
+Gygi2024 corresponds to Yang et al. 2024.
+CysLENS_2026 corresponds to Singh et al. 2026, a preprint.
+ALL combines studies or cell lines. Study subsets use the same pooled fits. The external evaluation uses Biggs et al. 2025.
+A development observation is a compound–site measurement in an assay condition. A ranking group is a site within a study, condition and test fold. An external group is a site in one cell line. Sites and proteins can occur in multiple groups.
+
+Representations
+D = physchem16, the 16 descriptors listed in Analysis_record.json.
+F = ecfp4, the chiral 2,048-bit binary radius-two Morgan fingerprint.
+F + D = ecfp4_physchem16. The fragment name precedes the double underscore.
+fragment = fragment representation, warhead flags and assay context, with no site features.
+window = adds W, the 21-residue sequence window. window_esm adds W and E, the projected ESM-2 vector. window_esm_af also adds A, the AlphaFold descriptors. Additional file 2 uses the window throughout for fitted models.
+Additional file 8 and the archive__ prefix refer to the earlier ECFP4 series. chem_context is F with warhead and context. full adds W. full_af adds W and A. esm adds W and E. esm_replace_window adds E only. esm_af adds W, E and A. esm_af_coverage adds W, E and the structure mapping flag.
+random and random_expectation use uniform sampling without replacement. Expected counts can be non-integers.
+
+How to read the numbers
+Unless named _pct, _pp or per_100, rates and differences are fractions. Multiply by 100 to convert a fraction to a percentage or a difference to percentage points. EF and hit_enrichment are fold changes. Blank fields indicate unavailable or inapplicable values.
+n and hits in the fold table are observations and strict positives. AP is average precision. Global AP averages the fold AP values with equal weight. AUROC is area under the receiver operating characteristic curve. Brier is mean squared prediction error. precision_top_1pct is the proportion of observed hits among the highest-scoring 1% of observations.
+cohort = ge1 requires at least one distinct positive training compound at that site. exact1, two_to_four and ge5 correspond to one, two through four and at least five. fixed25 requires 25 or more labeled candidates regardless of selection budget K.
+fraction_ge1 = Success@K, the fraction of eligible groups with one or more recovered hits, averaging over ties. mean_hits counts hits per group in K selections. precision = mean_hits divided by K. EF compares mean_hits with its random expectation. success_given_hit_available restricts the denominator to groups with observed hits. mixed_group_AP averages AP among groups containing both labels before applying a minimum candidate count. These denominators differ.
+delta = candidate minus baseline or control. ci_low and ci_high in the development rankings are 95% paired protein bootstrap bounds. External changes and fold-specific changes with _pp suffix are already in percentage points.
+In files 9 and 10, rows counts discordant comparisons and units counts fragment pair contexts or stereoisomer pairs. accuracy gives directions equal weight within a reversal unit and units equal weight overall. row_accuracy gives each comparison equal weight. Ties receive half credit. balanced_accuracy in file 5 refers to the reversal challenge. singleton_strata counts directions or pairs with only one comparison. protein, scaffold and crossed intervals use the indicated cluster weights. stereo includes all discordant stereoisomer comparisons, while stereo_ge1 requires a training hit.
+
+External evaluation
+known_pair_disjoint excludes site–isomeric structure pairs in the development input across all conditions. known_site_graph_disjoint uses connectivity instead. known_all allows overlap. new_compound, new_connectivity and new_scaffold exclude the corresponding entry in the development registry. ge5_pair_disjoint also requires five prior positive training compounds.
+y_strict requires CR ≥ 4 and −log10(p) ≥ 1.3. y_paper_threshold uses CR ≥ 2 with the same significance cutoff. Both apply measurement quality filters.
+frozen ranks labeled candidates in groups with at least 25 labels. expanded_ranking ranks all measured candidates in those same groups. measured_eligibility requires at least 25 measurements and ranks all measured candidates. Only observed positives count as recovered hits.
+hit_groups counts groups with an available hit. successful_groups counts groups with a hit in five selections. top5_hits counts all selected observed positives. observed_hit_recovery_pct uses observed positives as its denominator. observed_hits_per_100_picks uses all selections. Additional file 13 lists one-based first-hit ranks among measured candidates. eligible refers to the original labeled group rule. File 14 reports availability before the minimum size filter, with eligible25 giving the number of groups that pass.
+Gene labels in Fig. 3 correspond to P24752 (ACAT1), P78417 (GSTO1), Q02252 (ALDH6A1), Q86X76 (NIT1) and Q9NQR4 (NIT2).

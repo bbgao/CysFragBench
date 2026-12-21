@@ -1,0 +1,321 @@
+study,fold,groups,baseline,candidate,baseline_success,candidate_success,delta_pp,study_label
+ALL,0,9359,physchem16__fragment,physchem16__window,0.02788759483,0.02945827546,0.1570680628,Combined
+ALL,0,9359,physchem16__fragment,physchem16__window_esm,0.02788759483,0.0296506037,0.1763008868,Combined
+ALL,0,9359,physchem16__fragment,physchem16__window_esm_af,0.02788759483,0.02959717919,0.1709584357,Combined
+ALL,0,9359,physchem16__window,physchem16__window_esm,0.02945827546,0.0296506037,0.01923282402,Combined
+ALL,0,9359,physchem16__window_esm,physchem16__window_esm_af,0.0296506037,0.02959717919,-0.005342451117,Combined
+ALL,0,9359,physchem16__window,physchem16__window_esm_af,0.02945827546,0.02959717919,0.0138903729,Combined
+ALL,0,9359,ecfp4_physchem16__fragment,ecfp4_physchem16__window,0.0282081419,0.02751362325,-0.06945186452,Combined
+ALL,0,9359,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm,0.0282081419,0.02922320761,0.1015065712,Combined
+ALL,0,9359,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm_af,0.0282081419,0.03087936745,0.2671225558,Combined
+ALL,0,9359,ecfp4_physchem16__window,ecfp4_physchem16__window_esm,0.02751362325,0.02922320761,0.1709584357,Combined
+ALL,0,9359,ecfp4_physchem16__window_esm,ecfp4_physchem16__window_esm_af,0.02922320761,0.03087936745,0.1656159846,Combined
+ALL,0,9359,ecfp4_physchem16__window,ecfp4_physchem16__window_esm_af,0.02751362325,0.03087936745,0.3365744203,Combined
+ALL,0,9359,physchem16__fragment,ecfp4_physchem16__fragment,0.02788759483,0.0282081419,0.0320547067,Combined
+ALL,0,9359,physchem16__window,ecfp4_physchem16__window,0.02945827546,0.02751362325,-0.1944652206,Combined
+ALL,0,9359,physchem16__window_esm,ecfp4_physchem16__window_esm,0.0296506037,0.02922320761,-0.04273960893,Combined
+ALL,0,9359,physchem16__window_esm_af,ecfp4_physchem16__window_esm_af,0.02959717919,0.03087936745,0.1282188268,Combined
+CysLENS_2026,0,2296,physchem16__fragment,physchem16__window,0.04202961672,0.04385888502,0.1829268293,Singh 2026
+CysLENS_2026,0,2296,physchem16__fragment,physchem16__window_esm,0.04202961672,0.04573170732,0.3702090592,Singh 2026
+CysLENS_2026,0,2296,physchem16__fragment,physchem16__window_esm_af,0.04202961672,0.04268292683,0.06533101045,Singh 2026
+CysLENS_2026,0,2296,physchem16__window,physchem16__window_esm,0.04385888502,0.04573170732,0.18728223,Singh 2026
+CysLENS_2026,0,2296,physchem16__window_esm,physchem16__window_esm_af,0.04573170732,0.04268292683,-0.3048780488,Singh 2026
+CysLENS_2026,0,2296,physchem16__window,physchem16__window_esm_af,0.04385888502,0.04268292683,-0.1175958188,Singh 2026
+CysLENS_2026,0,2296,ecfp4_physchem16__fragment,ecfp4_physchem16__window,0.04181184669,0.04094076655,-0.08710801394,Singh 2026
+CysLENS_2026,0,2296,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm,0.04181184669,0.04115853659,-0.06533101045,Singh 2026
+CysLENS_2026,0,2296,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm_af,0.04181184669,0.0474738676,0.5662020906,Singh 2026
+CysLENS_2026,0,2296,ecfp4_physchem16__window,ecfp4_physchem16__window_esm,0.04094076655,0.04115853659,0.02177700348,Singh 2026
+CysLENS_2026,0,2296,ecfp4_physchem16__window_esm,ecfp4_physchem16__window_esm_af,0.04115853659,0.0474738676,0.631533101,Singh 2026
+CysLENS_2026,0,2296,ecfp4_physchem16__window,ecfp4_physchem16__window_esm_af,0.04094076655,0.0474738676,0.6533101045,Singh 2026
+CysLENS_2026,0,2296,physchem16__fragment,ecfp4_physchem16__fragment,0.04202961672,0.04181184669,-0.02177700348,Singh 2026
+CysLENS_2026,0,2296,physchem16__window,ecfp4_physchem16__window,0.04385888502,0.04094076655,-0.2918118467,Singh 2026
+CysLENS_2026,0,2296,physchem16__window_esm,ecfp4_physchem16__window_esm,0.04573170732,0.04115853659,-0.4573170732,Singh 2026
+CysLENS_2026,0,2296,physchem16__window_esm_af,ecfp4_physchem16__window_esm_af,0.04268292683,0.0474738676,0.4790940767,Singh 2026
+Gygi2021,0,5178,physchem16__fragment,physchem16__window,0.03061027424,0.03205870993,0.1448435689,Kuljanin 2021
+Gygi2021,0,5178,physchem16__fragment,physchem16__window_esm,0.03061027424,0.03196214755,0.135187331,Kuljanin 2021
+Gygi2021,0,5178,physchem16__fragment,physchem16__window_esm_af,0.03061027424,0.03302433372,0.2414059482,Kuljanin 2021
+Gygi2021,0,5178,physchem16__window,physchem16__window_esm,0.03205870993,0.03196214755,-0.00965623793,Kuljanin 2021
+Gygi2021,0,5178,physchem16__window_esm,physchem16__window_esm_af,0.03196214755,0.03302433372,0.1062186172,Kuljanin 2021
+Gygi2021,0,5178,physchem16__window,physchem16__window_esm_af,0.03205870993,0.03302433372,0.0965623793,Kuljanin 2021
+Gygi2021,0,5178,ecfp4_physchem16__fragment,ecfp4_physchem16__window,0.03070683662,0.03003089996,-0.06759366551,Kuljanin 2021
+Gygi2021,0,5178,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm,0.03070683662,0.03302433372,0.2317497103,Kuljanin 2021
+Gygi2021,0,5178,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm_af,0.03070683662,0.0326380842,0.1931247586,Kuljanin 2021
+Gygi2021,0,5178,ecfp4_physchem16__window,ecfp4_physchem16__window_esm,0.03003089996,0.03302433372,0.2993433758,Kuljanin 2021
+Gygi2021,0,5178,ecfp4_physchem16__window_esm,ecfp4_physchem16__window_esm_af,0.03302433372,0.0326380842,-0.03862495172,Kuljanin 2021
+Gygi2021,0,5178,ecfp4_physchem16__window,ecfp4_physchem16__window_esm_af,0.03003089996,0.0326380842,0.2607184241,Kuljanin 2021
+Gygi2021,0,5178,physchem16__fragment,ecfp4_physchem16__fragment,0.03061027424,0.03070683662,0.00965623793,Kuljanin 2021
+Gygi2021,0,5178,physchem16__window,ecfp4_physchem16__window,0.03205870993,0.03003089996,-0.2027809965,Kuljanin 2021
+Gygi2021,0,5178,physchem16__window_esm,ecfp4_physchem16__window_esm,0.03196214755,0.03302433372,0.1062186172,Kuljanin 2021
+Gygi2021,0,5178,physchem16__window_esm_af,ecfp4_physchem16__window_esm_af,0.03302433372,0.0326380842,-0.03862495172,Kuljanin 2021
+Gygi2024,0,1885,physchem16__fragment,physchem16__window,0.003183023873,0.004774535809,0.1591511936,Yang 2024
+Gygi2024,0,1885,physchem16__fragment,physchem16__window_esm,0.003183023873,0.003713527851,0.05305039788,Yang 2024
+Gygi2024,0,1885,physchem16__fragment,physchem16__window_esm_af,0.003183023873,0.00424403183,0.1061007958,Yang 2024
+Gygi2024,0,1885,physchem16__window,physchem16__window_esm,0.004774535809,0.003713527851,-0.1061007958,Yang 2024
+Gygi2024,0,1885,physchem16__window_esm,physchem16__window_esm_af,0.003713527851,0.00424403183,0.05305039788,Yang 2024
+Gygi2024,0,1885,physchem16__window,physchem16__window_esm_af,0.004774535809,0.00424403183,-0.05305039788,Yang 2024
+Gygi2024,0,1885,ecfp4_physchem16__fragment,ecfp4_physchem16__window,0.004774535809,0.00424403183,-0.05305039788,Yang 2024
+Gygi2024,0,1885,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm,0.004774535809,0.00424403183,-0.05305039788,Yang 2024
+Gygi2024,0,1885,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm_af,0.004774535809,0.005835543767,0.1061007958,Yang 2024
+Gygi2024,0,1885,ecfp4_physchem16__window,ecfp4_physchem16__window_esm,0.00424403183,0.00424403183,0,Yang 2024
+Gygi2024,0,1885,ecfp4_physchem16__window_esm,ecfp4_physchem16__window_esm_af,0.00424403183,0.005835543767,0.1591511936,Yang 2024
+Gygi2024,0,1885,ecfp4_physchem16__window,ecfp4_physchem16__window_esm_af,0.00424403183,0.005835543767,0.1591511936,Yang 2024
+Gygi2024,0,1885,physchem16__fragment,ecfp4_physchem16__fragment,0.003183023873,0.004774535809,0.1591511936,Yang 2024
+Gygi2024,0,1885,physchem16__window,ecfp4_physchem16__window,0.004774535809,0.00424403183,-0.05305039788,Yang 2024
+Gygi2024,0,1885,physchem16__window_esm,ecfp4_physchem16__window_esm,0.003713527851,0.00424403183,0.05305039788,Yang 2024
+Gygi2024,0,1885,physchem16__window_esm_af,ecfp4_physchem16__window_esm_af,0.00424403183,0.005835543767,0.1591511936,Yang 2024
+ALL,1,9912,physchem16__fragment,physchem16__window,0.03914447135,0.0407334544,0.1588983051,Combined
+ALL,1,9912,physchem16__fragment,physchem16__window_esm,0.03914447135,0.04018697875,0.1042507398,Combined
+ALL,1,9912,physchem16__fragment,physchem16__window_esm_af,0.03914447135,0.03692493947,-0.2219531881,Combined
+ALL,1,9912,physchem16__window,physchem16__window_esm,0.0407334544,0.04018697875,-0.05464756524,Combined
+ALL,1,9912,physchem16__window_esm,physchem16__window_esm_af,0.04018697875,0.03692493947,-0.3262039279,Combined
+ALL,1,9912,physchem16__window,physchem16__window_esm_af,0.0407334544,0.03692493947,-0.3808514931,Combined
+ALL,1,9912,ecfp4_physchem16__fragment,ecfp4_physchem16__window,0.04015334948,0.04091000807,0.07566585956,Combined
+ALL,1,9912,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm,0.04015334948,0.04005246166,-0.01008878128,Combined
+ALL,1,9912,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm_af,0.04015334948,0.04020379338,0.005044390638,Combined
+ALL,1,9912,ecfp4_physchem16__window,ecfp4_physchem16__window_esm,0.04091000807,0.04005246166,-0.08575464084,Combined
+ALL,1,9912,ecfp4_physchem16__window_esm,ecfp4_physchem16__window_esm_af,0.04005246166,0.04020379338,0.01513317191,Combined
+ALL,1,9912,ecfp4_physchem16__window,ecfp4_physchem16__window_esm_af,0.04091000807,0.04020379338,-0.07062146893,Combined
+ALL,1,9912,physchem16__fragment,ecfp4_physchem16__fragment,0.03914447135,0.04015334948,0.1008878128,Combined
+ALL,1,9912,physchem16__window,ecfp4_physchem16__window,0.0407334544,0.04091000807,0.01765536723,Combined
+ALL,1,9912,physchem16__window_esm,ecfp4_physchem16__window_esm,0.04018697875,0.04005246166,-0.01345170837,Combined
+ALL,1,9912,physchem16__window_esm_af,ecfp4_physchem16__window_esm_af,0.03692493947,0.04020379338,0.3278853914,Combined
+CysLENS_2026,1,2324,physchem16__fragment,physchem16__window,0.03829604131,0.04055507745,0.2259036145,Singh 2026
+CysLENS_2026,1,2324,physchem16__fragment,physchem16__window_esm,0.03829604131,0.04016064257,0.1864601262,Singh 2026
+CysLENS_2026,1,2324,physchem16__fragment,physchem16__window_esm_af,0.03829604131,0.03442340792,-0.3872633391,Singh 2026
+CysLENS_2026,1,2324,physchem16__window,physchem16__window_esm,0.04055507745,0.04016064257,-0.03944348824,Singh 2026
+CysLENS_2026,1,2324,physchem16__window_esm,physchem16__window_esm_af,0.04016064257,0.03442340792,-0.5737234653,Singh 2026
+CysLENS_2026,1,2324,physchem16__window,physchem16__window_esm_af,0.04055507745,0.03442340792,-0.6131669535,Singh 2026
+CysLENS_2026,1,2324,ecfp4_physchem16__fragment,ecfp4_physchem16__window,0.03743545611,0.040232358,0.2796901893,Singh 2026
+CysLENS_2026,1,2324,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm,0.03743545611,0.04561101549,0.817555938,Singh 2026
+CysLENS_2026,1,2324,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm_af,0.03743545611,0.0410929432,0.3657487091,Singh 2026
+CysLENS_2026,1,2324,ecfp4_physchem16__window,ecfp4_physchem16__window_esm,0.040232358,0.04561101549,0.5378657487,Singh 2026
+CysLENS_2026,1,2324,ecfp4_physchem16__window_esm,ecfp4_physchem16__window_esm_af,0.04561101549,0.0410929432,-0.4518072289,Singh 2026
+CysLENS_2026,1,2324,ecfp4_physchem16__window,ecfp4_physchem16__window_esm_af,0.040232358,0.0410929432,0.08605851979,Singh 2026
+CysLENS_2026,1,2324,physchem16__fragment,ecfp4_physchem16__fragment,0.03829604131,0.03743545611,-0.08605851979,Singh 2026
+CysLENS_2026,1,2324,physchem16__window,ecfp4_physchem16__window,0.04055507745,0.040232358,-0.03227194492,Singh 2026
+CysLENS_2026,1,2324,physchem16__window_esm,ecfp4_physchem16__window_esm,0.04016064257,0.04561101549,0.545037292,Singh 2026
+CysLENS_2026,1,2324,physchem16__window_esm_af,ecfp4_physchem16__window_esm_af,0.03442340792,0.0410929432,0.6669535284,Singh 2026
+Gygi2021,1,5641,physchem16__fragment,physchem16__window,0.0439638362,0.04511611416,0.1152277965,Kuljanin 2021
+Gygi2021,1,5641,physchem16__fragment,physchem16__window_esm,0.0439638362,0.04414110973,0.01772735331,Kuljanin 2021
+Gygi2021,1,5641,physchem16__fragment,physchem16__window_esm_af,0.0439638362,0.04307746853,-0.08863676653,Kuljanin 2021
+Gygi2021,1,5641,physchem16__window,physchem16__window_esm,0.04511611416,0.04414110973,-0.09750044318,Kuljanin 2021
+Gygi2021,1,5641,physchem16__window_esm,physchem16__window_esm_af,0.04414110973,0.04307746853,-0.1063641198,Kuljanin 2021
+Gygi2021,1,5641,physchem16__window,physchem16__window_esm_af,0.04511611416,0.04307746853,-0.203864563,Kuljanin 2021
+Gygi2021,1,5641,ecfp4_physchem16__fragment,ecfp4_physchem16__window,0.04573657153,0.04591384506,0.01772735331,Kuljanin 2021
+Gygi2021,1,5641,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm,0.04573657153,0.04325474207,-0.2481829463,Kuljanin 2021
+Gygi2021,1,5641,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm_af,0.04573657153,0.04485020386,-0.08863676653,Kuljanin 2021
+Gygi2021,1,5641,ecfp4_physchem16__window,ecfp4_physchem16__window_esm,0.04591384506,0.04325474207,-0.2659102996,Kuljanin 2021
+Gygi2021,1,5641,ecfp4_physchem16__window_esm,ecfp4_physchem16__window_esm_af,0.04325474207,0.04485020386,0.1595461798,Kuljanin 2021
+Gygi2021,1,5641,ecfp4_physchem16__window,ecfp4_physchem16__window_esm_af,0.04591384506,0.04485020386,-0.1063641198,Kuljanin 2021
+Gygi2021,1,5641,physchem16__fragment,ecfp4_physchem16__fragment,0.0439638362,0.04573657153,0.1772735331,Kuljanin 2021
+Gygi2021,1,5641,physchem16__window,ecfp4_physchem16__window,0.04511611416,0.04591384506,0.07977308988,Kuljanin 2021
+Gygi2021,1,5641,physchem16__window_esm,ecfp4_physchem16__window_esm,0.04414110973,0.04325474207,-0.08863676653,Kuljanin 2021
+Gygi2021,1,5641,physchem16__window_esm_af,ecfp4_physchem16__window_esm_af,0.04307746853,0.04485020386,0.1772735331,Kuljanin 2021
+Gygi2024,1,1947,physchem16__fragment,physchem16__window,0.02619414484,0.02824858757,0.2054442732,Yang 2024
+Gygi2024,1,1947,physchem16__fragment,physchem16__window_esm,0.02619414484,0.02876219825,0.2568053416,Yang 2024
+Gygi2024,1,1947,physchem16__fragment,physchem16__window_esm_af,0.02619414484,0.02208525937,-0.4108885465,Yang 2024
+Gygi2024,1,1947,physchem16__window,physchem16__window_esm,0.02824858757,0.02876219825,0.05136106831,Yang 2024
+Gygi2024,1,1947,physchem16__window_esm,physchem16__window_esm_af,0.02876219825,0.02208525937,-0.667693888,Yang 2024
+Gygi2024,1,1947,physchem16__window,physchem16__window_esm_af,0.02824858757,0.02208525937,-0.6163328197,Yang 2024
+Gygi2024,1,1947,ecfp4_physchem16__fragment,ecfp4_physchem16__window,0.0272213662,0.0272213662,0,Yang 2024
+Gygi2024,1,1947,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm,0.0272213662,0.02413970211,-0.3081664099,Yang 2024
+Gygi2024,1,1947,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm_af,0.0272213662,0.02568053416,-0.1540832049,Yang 2024
+Gygi2024,1,1947,ecfp4_physchem16__window,ecfp4_physchem16__window_esm,0.0272213662,0.02413970211,-0.3081664099,Yang 2024
+Gygi2024,1,1947,ecfp4_physchem16__window_esm,ecfp4_physchem16__window_esm_af,0.02413970211,0.02568053416,0.1540832049,Yang 2024
+Gygi2024,1,1947,ecfp4_physchem16__window,ecfp4_physchem16__window_esm_af,0.0272213662,0.02568053416,-0.1540832049,Yang 2024
+Gygi2024,1,1947,physchem16__fragment,ecfp4_physchem16__fragment,0.02619414484,0.0272213662,0.1027221366,Yang 2024
+Gygi2024,1,1947,physchem16__window,ecfp4_physchem16__window,0.02824858757,0.0272213662,-0.1027221366,Yang 2024
+Gygi2024,1,1947,physchem16__window_esm,ecfp4_physchem16__window_esm,0.02876219825,0.02413970211,-0.4622496148,Yang 2024
+Gygi2024,1,1947,physchem16__window_esm_af,ecfp4_physchem16__window_esm_af,0.02208525937,0.02568053416,0.3595274782,Yang 2024
+ALL,2,10593,physchem16__fragment,physchem16__window,0.0497498348,0.04569055036,-0.4059284433,Combined
+ALL,2,10593,physchem16__fragment,physchem16__window_esm,0.0497498348,0.04833380534,-0.1416029453,Combined
+ALL,2,10593,physchem16__fragment,physchem16__window_esm_af,0.0497498348,0.04578495233,-0.396488247,Combined
+ALL,2,10593,physchem16__window,physchem16__window_esm,0.04569055036,0.04833380534,0.264325498,Combined
+ALL,2,10593,physchem16__window_esm,physchem16__window_esm_af,0.04833380534,0.04578495233,-0.2548853016,Combined
+ALL,2,10593,physchem16__window,physchem16__window_esm_af,0.04569055036,0.04578495233,0.009440196356,Combined
+ALL,2,10593,ecfp4_physchem16__fragment,ecfp4_physchem16__window,0.04550174644,0.04738978571,0.1888039271,Combined
+ALL,2,10593,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm,0.04550174644,0.04852260927,0.3020862834,Combined
+ALL,2,10593,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm_af,0.04550174644,0.04748418767,0.1982441235,Combined
+ALL,2,10593,ecfp4_physchem16__window,ecfp4_physchem16__window_esm,0.04738978571,0.04852260927,0.1132823563,Combined
+ALL,2,10593,ecfp4_physchem16__window_esm,ecfp4_physchem16__window_esm_af,0.04852260927,0.04748418767,-0.1038421599,Combined
+ALL,2,10593,ecfp4_physchem16__window,ecfp4_physchem16__window_esm_af,0.04738978571,0.04748418767,0.009440196356,Combined
+ALL,2,10593,physchem16__fragment,ecfp4_physchem16__fragment,0.0497498348,0.04550174644,-0.424808836,Combined
+ALL,2,10593,physchem16__window,ecfp4_physchem16__window,0.04569055036,0.04738978571,0.1699235344,Combined
+ALL,2,10593,physchem16__window_esm,ecfp4_physchem16__window_esm,0.04833380534,0.04852260927,0.01888039271,Combined
+ALL,2,10593,physchem16__window_esm_af,ecfp4_physchem16__window_esm_af,0.04578495233,0.04748418767,0.1699235344,Combined
+CysLENS_2026,2,2227,physchem16__fragment,physchem16__window,0.05298607993,0.0480466996,-0.4939380332,Singh 2026
+CysLENS_2026,2,2227,physchem16__fragment,physchem16__window_esm,0.05298607993,0.04849573417,-0.4490345757,Singh 2026
+CysLENS_2026,2,2227,physchem16__fragment,physchem16__window_esm_af,0.05298607993,0.04490345757,-0.8082622362,Singh 2026
+CysLENS_2026,2,2227,physchem16__window,physchem16__window_esm,0.0480466996,0.04849573417,0.04490345757,Singh 2026
+CysLENS_2026,2,2227,physchem16__window_esm,physchem16__window_esm_af,0.04849573417,0.04490345757,-0.3592276605,Singh 2026
+CysLENS_2026,2,2227,physchem16__window,physchem16__window_esm_af,0.0480466996,0.04490345757,-0.314324203,Singh 2026
+CysLENS_2026,2,2227,ecfp4_physchem16__fragment,ecfp4_physchem16__window,0.0368208352,0.04669959587,0.9878760665,Singh 2026
+CysLENS_2026,2,2227,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm,0.0368208352,0.04445442299,0.7633587786,Singh 2026
+CysLENS_2026,2,2227,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm_af,0.0368208352,0.03996407723,0.314324203,Singh 2026
+CysLENS_2026,2,2227,ecfp4_physchem16__window,ecfp4_physchem16__window_esm,0.04669959587,0.04445442299,-0.2245172878,Singh 2026
+CysLENS_2026,2,2227,ecfp4_physchem16__window_esm,ecfp4_physchem16__window_esm_af,0.04445442299,0.03996407723,-0.4490345757,Singh 2026
+CysLENS_2026,2,2227,ecfp4_physchem16__window,ecfp4_physchem16__window_esm_af,0.04669959587,0.03996407723,-0.6735518635,Singh 2026
+CysLENS_2026,2,2227,physchem16__fragment,ecfp4_physchem16__fragment,0.05298607993,0.0368208352,-1.616524472,Singh 2026
+CysLENS_2026,2,2227,physchem16__window,ecfp4_physchem16__window,0.0480466996,0.04669959587,-0.1347103727,Singh 2026
+CysLENS_2026,2,2227,physchem16__window_esm,ecfp4_physchem16__window_esm,0.04849573417,0.04445442299,-0.4041311181,Singh 2026
+CysLENS_2026,2,2227,physchem16__window_esm_af,ecfp4_physchem16__window_esm_af,0.04490345757,0.03996407723,-0.4939380332,Singh 2026
+Gygi2021,2,6284,physchem16__fragment,physchem16__window,0.05537873966,0.05490133673,-0.04774029281,Kuljanin 2021
+Gygi2021,2,6284,physchem16__fragment,physchem16__window_esm,0.05537873966,0.05649267982,0.1113940165,Kuljanin 2021
+Gygi2021,2,6284,physchem16__fragment,physchem16__window_esm_af,0.05537873966,0.05490133673,-0.04774029281,Kuljanin 2021
+Gygi2021,2,6284,physchem16__window,physchem16__window_esm,0.05490133673,0.05649267982,0.1591343094,Kuljanin 2021
+Gygi2021,2,6284,physchem16__window_esm,physchem16__window_esm_af,0.05649267982,0.05490133673,-0.1591343094,Kuljanin 2021
+Gygi2021,2,6284,physchem16__window,physchem16__window_esm_af,0.05490133673,0.05490133673,0,Kuljanin 2021
+Gygi2021,2,6284,ecfp4_physchem16__fragment,ecfp4_physchem16__window,0.05124124761,0.0526734564,0.1432208784,Kuljanin 2021
+Gygi2021,2,6284,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm,0.05124124761,0.05521960535,0.3978357734,Kuljanin 2021
+Gygi2021,2,6284,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm_af,0.05124124761,0.05490133673,0.3660089115,Kuljanin 2021
+Gygi2021,2,6284,ecfp4_physchem16__window,ecfp4_physchem16__window_esm,0.0526734564,0.05521960535,0.254614895,Kuljanin 2021
+Gygi2021,2,6284,ecfp4_physchem16__window_esm,ecfp4_physchem16__window_esm_af,0.05521960535,0.05490133673,-0.03182686187,Kuljanin 2021
+Gygi2021,2,6284,ecfp4_physchem16__window,ecfp4_physchem16__window_esm_af,0.0526734564,0.05490133673,0.2227880331,Kuljanin 2021
+Gygi2021,2,6284,physchem16__fragment,ecfp4_physchem16__fragment,0.05537873966,0.05124124761,-0.4137492043,Kuljanin 2021
+Gygi2021,2,6284,physchem16__window,ecfp4_physchem16__window,0.05490133673,0.0526734564,-0.2227880331,Kuljanin 2021
+Gygi2021,2,6284,physchem16__window_esm,ecfp4_physchem16__window_esm,0.05649267982,0.05521960535,-0.1273074475,Kuljanin 2021
+Gygi2021,2,6284,physchem16__window_esm_af,ecfp4_physchem16__window_esm_af,0.05490133673,0.05490133673,0,Kuljanin 2021
+Gygi2024,2,2082,physchem16__fragment,physchem16__window,0.0292987512,0.0153698367,-1.392891451,Yang 2024
+Gygi2024,2,2082,physchem16__fragment,physchem16__window_esm,0.0292987512,0.02353506244,-0.5763688761,Yang 2024
+Gygi2024,2,2082,physchem16__fragment,physchem16__window_esm_af,0.0292987512,0.01921229587,-1.008645533,Yang 2024
+Gygi2024,2,2082,physchem16__window,physchem16__window_esm,0.0153698367,0.02353506244,0.8165225744,Yang 2024
+Gygi2024,2,2082,physchem16__window_esm,physchem16__window_esm_af,0.02353506244,0.01921229587,-0.4322766571,Yang 2024
+Gygi2024,2,2082,physchem16__window,physchem16__window_esm_af,0.0153698367,0.01921229587,0.3842459174,Yang 2024
+Gygi2024,2,2082,ecfp4_physchem16__fragment,ecfp4_physchem16__window,0.03746397695,0.03218059558,-0.5283381364,Yang 2024
+Gygi2024,2,2082,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm,0.03746397695,0.03266090298,-0.4803073967,Yang 2024
+Gygi2024,2,2082,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm_af,0.03746397695,0.03314121037,-0.4322766571,Yang 2024
+Gygi2024,2,2082,ecfp4_physchem16__window,ecfp4_physchem16__window_esm,0.03218059558,0.03266090298,0.04803073967,Yang 2024
+Gygi2024,2,2082,ecfp4_physchem16__window_esm,ecfp4_physchem16__window_esm_af,0.03266090298,0.03314121037,0.04803073967,Yang 2024
+Gygi2024,2,2082,ecfp4_physchem16__window,ecfp4_physchem16__window_esm_af,0.03218059558,0.03314121037,0.09606147935,Yang 2024
+Gygi2024,2,2082,physchem16__fragment,ecfp4_physchem16__fragment,0.0292987512,0.03746397695,0.8165225744,Yang 2024
+Gygi2024,2,2082,physchem16__window,ecfp4_physchem16__window,0.0153698367,0.03218059558,1.681075889,Yang 2024
+Gygi2024,2,2082,physchem16__window_esm,ecfp4_physchem16__window_esm,0.02353506244,0.03266090298,0.9125840538,Yang 2024
+Gygi2024,2,2082,physchem16__window_esm_af,ecfp4_physchem16__window_esm_af,0.01921229587,0.03314121037,1.392891451,Yang 2024
+ALL,3,8501,physchem16__fragment,physchem16__window,0.08387248559,0.09240089401,0.8528408423,Combined
+ALL,3,8501,physchem16__fragment,physchem16__window_esm,0.08387248559,0.09322432655,0.935184096,Combined
+ALL,3,8501,physchem16__fragment,physchem16__window_esm_af,0.08387248559,0.09151864487,0.7646159275,Combined
+ALL,3,8501,physchem16__window,physchem16__window_esm,0.09240089401,0.09322432655,0.08234325373,Combined
+ALL,3,8501,physchem16__window_esm,physchem16__window_esm_af,0.09322432655,0.09151864487,-0.1705681685,Combined
+ALL,3,8501,physchem16__window,physchem16__window_esm_af,0.09240089401,0.09151864487,-0.08822491472,Combined
+ALL,3,8501,ecfp4_physchem16__fragment,ecfp4_physchem16__window,0.07657922597,0.08893071403,1.235148806,Combined
+ALL,3,8501,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm,0.07657922597,0.08928361369,1.270438772,Combined
+ALL,3,8501,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm_af,0.07657922597,0.08863663098,1.205740501,Combined
+ALL,3,8501,ecfp4_physchem16__window,ecfp4_physchem16__window_esm,0.08893071403,0.08928361369,0.03528996589,Combined
+ALL,3,8501,ecfp4_physchem16__window_esm,ecfp4_physchem16__window_esm_af,0.08928361369,0.08863663098,-0.06469827079,Combined
+ALL,3,8501,ecfp4_physchem16__window,ecfp4_physchem16__window_esm_af,0.08893071403,0.08863663098,-0.02940830491,Combined
+ALL,3,8501,physchem16__fragment,ecfp4_physchem16__fragment,0.08387248559,0.07657922597,-0.7293259617,Combined
+ALL,3,8501,physchem16__window,ecfp4_physchem16__window,0.09240089401,0.08893071403,-0.3470179979,Combined
+ALL,3,8501,physchem16__window_esm,ecfp4_physchem16__window_esm,0.09322432655,0.08928361369,-0.3940712857,Combined
+ALL,3,8501,physchem16__window_esm_af,ecfp4_physchem16__window_esm_af,0.09151864487,0.08863663098,-0.2882013881,Combined
+CysLENS_2026,3,2029,physchem16__fragment,physchem16__window,0.04977821587,0.08403154263,3.425332676,Singh 2026
+CysLENS_2026,3,2029,physchem16__fragment,physchem16__window_esm,0.04977821587,0.08846722523,3.868900936,Singh 2026
+CysLENS_2026,3,2029,physchem16__fragment,physchem16__window_esm_af,0.04977821587,0.08526367669,3.548546082,Singh 2026
+CysLENS_2026,3,2029,physchem16__window,physchem16__window_esm,0.08403154263,0.08846722523,0.4435682602,Singh 2026
+CysLENS_2026,3,2029,physchem16__window_esm,physchem16__window_esm_af,0.08846722523,0.08526367669,-0.3203548546,Singh 2026
+CysLENS_2026,3,2029,physchem16__window,physchem16__window_esm_af,0.08403154263,0.08526367669,0.1232134056,Singh 2026
+CysLENS_2026,3,2029,ecfp4_physchem16__fragment,ecfp4_physchem16__window,0.02710694924,0.0680137999,4.090685067,Singh 2026
+CysLENS_2026,3,2029,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm,0.02710694924,0.06949236077,4.238541153,Singh 2026
+CysLENS_2026,3,2029,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm_af,0.02710694924,0.06382454411,3.671759487,Singh 2026
+CysLENS_2026,3,2029,ecfp4_physchem16__window,ecfp4_physchem16__window_esm,0.0680137999,0.06949236077,0.1478560867,Singh 2026
+CysLENS_2026,3,2029,ecfp4_physchem16__window_esm,ecfp4_physchem16__window_esm_af,0.06949236077,0.06382454411,-0.5667816658,Singh 2026
+CysLENS_2026,3,2029,ecfp4_physchem16__window,ecfp4_physchem16__window_esm_af,0.0680137999,0.06382454411,-0.4189255791,Singh 2026
+CysLENS_2026,3,2029,physchem16__fragment,ecfp4_physchem16__fragment,0.04977821587,0.02710694924,-2.267126663,Singh 2026
+CysLENS_2026,3,2029,physchem16__window,ecfp4_physchem16__window,0.08403154263,0.0680137999,-1.601774273,Singh 2026
+CysLENS_2026,3,2029,physchem16__window_esm,ecfp4_physchem16__window_esm,0.08846722523,0.06949236077,-1.897486447,Singh 2026
+CysLENS_2026,3,2029,physchem16__window_esm_af,ecfp4_physchem16__window_esm_af,0.08526367669,0.06382454411,-2.143913258,Singh 2026
+Gygi2021,3,4781,physchem16__fragment,physchem16__window,0.09997908387,0.09914243882,-0.08366450533,Kuljanin 2021
+Gygi2021,3,4781,physchem16__fragment,physchem16__window_esm,0.09997908387,0.09976992261,-0.02091612633,Kuljanin 2021
+Gygi2021,3,4781,physchem16__fragment,physchem16__window_esm_af,0.09997908387,0.1008157289,0.08366450533,Kuljanin 2021
+Gygi2021,3,4781,physchem16__window,physchem16__window_esm,0.09914243882,0.09976992261,0.062748379,Kuljanin 2021
+Gygi2021,3,4781,physchem16__window_esm,physchem16__window_esm_af,0.09976992261,0.1008157289,0.1045806317,Kuljanin 2021
+Gygi2021,3,4781,physchem16__window,physchem16__window_esm_af,0.09914243882,0.1008157289,0.1673290107,Kuljanin 2021
+Gygi2021,3,4781,ecfp4_physchem16__fragment,ecfp4_physchem16__window,0.09495921355,0.09914243882,0.4183225267,Kuljanin 2021
+Gygi2021,3,4781,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm,0.09495921355,0.09914243882,0.4183225267,Kuljanin 2021
+Gygi2021,3,4781,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm_af,0.09495921355,0.1010248902,0.6065676637,Kuljanin 2021
+Gygi2021,3,4781,ecfp4_physchem16__window,ecfp4_physchem16__window_esm,0.09914243882,0.09914243882,0,Kuljanin 2021
+Gygi2021,3,4781,ecfp4_physchem16__window_esm,ecfp4_physchem16__window_esm_af,0.09914243882,0.1010248902,0.188245137,Kuljanin 2021
+Gygi2021,3,4781,ecfp4_physchem16__window,ecfp4_physchem16__window_esm_af,0.09914243882,0.1010248902,0.188245137,Kuljanin 2021
+Gygi2021,3,4781,physchem16__fragment,ecfp4_physchem16__fragment,0.09997908387,0.09495921355,-0.501987032,Kuljanin 2021
+Gygi2021,3,4781,physchem16__window,ecfp4_physchem16__window,0.09914243882,0.09914243882,0,Kuljanin 2021
+Gygi2021,3,4781,physchem16__window_esm,ecfp4_physchem16__window_esm,0.09976992261,0.09914243882,-0.062748379,Kuljanin 2021
+Gygi2021,3,4781,physchem16__window_esm_af,ecfp4_physchem16__window_esm_af,0.1008157289,0.1010248902,0.02091612633,Kuljanin 2021
+Gygi2024,3,1691,physchem16__fragment,physchem16__window,0.07924305145,0.08338261384,0.4139562389,Yang 2024
+Gygi2024,3,1691,physchem16__fragment,physchem16__window_esm,0.07924305145,0.08042578356,0.1182732111,Yang 2024
+Gygi2024,3,1691,physchem16__fragment,physchem16__window_esm_af,0.07924305145,0.07273802484,-0.6505026611,Yang 2024
+Gygi2024,3,1691,physchem16__window,physchem16__window_esm,0.08338261384,0.08042578356,-0.2956830278,Yang 2024
+Gygi2024,3,1691,physchem16__window_esm,physchem16__window_esm_af,0.08042578356,0.07273802484,-0.7687758723,Yang 2024
+Gygi2024,3,1691,physchem16__window,physchem16__window_esm_af,0.08338261384,0.07273802484,-1.0644589,Yang 2024
+Gygi2024,3,1691,ecfp4_physchem16__fragment,ecfp4_physchem16__window,0.08397397989,0.085156712,0.1182732111,Yang 2024
+Gygi2024,3,1691,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm,0.08397397989,0.085156712,0.1182732111,Yang 2024
+Gygi2024,3,1691,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm_af,0.08397397989,0.08338261384,-0.05913660556,Yang 2024
+Gygi2024,3,1691,ecfp4_physchem16__window,ecfp4_physchem16__window_esm,0.085156712,0.085156712,0,Yang 2024
+Gygi2024,3,1691,ecfp4_physchem16__window_esm,ecfp4_physchem16__window_esm_af,0.085156712,0.08338261384,-0.1774098167,Yang 2024
+Gygi2024,3,1691,ecfp4_physchem16__window,ecfp4_physchem16__window_esm_af,0.085156712,0.08338261384,-0.1774098167,Yang 2024
+Gygi2024,3,1691,physchem16__fragment,ecfp4_physchem16__fragment,0.07924305145,0.08397397989,0.4730928445,Yang 2024
+Gygi2024,3,1691,physchem16__window,ecfp4_physchem16__window,0.08338261384,0.085156712,0.1774098167,Yang 2024
+Gygi2024,3,1691,physchem16__window_esm,ecfp4_physchem16__window_esm,0.08042578356,0.085156712,0.4730928445,Yang 2024
+Gygi2024,3,1691,physchem16__window_esm_af,ecfp4_physchem16__window_esm_af,0.07273802484,0.08338261384,1.0644589,Yang 2024
+ALL,4,8667,physchem16__fragment,physchem16__window,0.06645898235,0.07020883812,0.3749855775,Combined
+ALL,4,8667,physchem16__fragment,physchem16__window_esm,0.06645898235,0.06968962732,0.3230644975,Combined
+ALL,4,8667,physchem16__fragment,physchem16__window_esm_af,0.06645898235,0.07159340025,0.5134417907,Combined
+ALL,4,8667,physchem16__window,physchem16__window_esm,0.07020883812,0.06968962732,-0.05192107996,Combined
+ALL,4,8667,physchem16__window_esm,physchem16__window_esm_af,0.06968962732,0.07159340025,0.1903772932,Combined
+ALL,4,8667,physchem16__window,physchem16__window_esm_af,0.07020883812,0.07159340025,0.1384562132,Combined
+ALL,4,8667,ecfp4_physchem16__fragment,ecfp4_physchem16__window,0.06645898235,0.06957424714,0.3115264798,Combined
+ALL,4,8667,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm,0.06645898235,0.07107418945,0.4615207107,Combined
+ALL,4,8667,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm_af,0.06645898235,0.06790123457,0.1442252221,Combined
+ALL,4,8667,ecfp4_physchem16__window,ecfp4_physchem16__window_esm,0.06957424714,0.07107418945,0.149994231,Combined
+ALL,4,8667,ecfp4_physchem16__window_esm,ecfp4_physchem16__window_esm_af,0.07107418945,0.06790123457,-0.3172954886,Combined
+ALL,4,8667,ecfp4_physchem16__window,ecfp4_physchem16__window_esm_af,0.06957424714,0.06790123457,-0.1673012576,Combined
+ALL,4,8667,physchem16__fragment,ecfp4_physchem16__fragment,0.06645898235,0.06645898235,0,Combined
+ALL,4,8667,physchem16__window,ecfp4_physchem16__window,0.07020883812,0.06957424714,-0.06345909773,Combined
+ALL,4,8667,physchem16__window_esm,ecfp4_physchem16__window_esm,0.06968962732,0.07107418945,0.1384562132,Combined
+ALL,4,8667,physchem16__window_esm_af,ecfp4_physchem16__window_esm_af,0.07159340025,0.06790123457,-0.3692165686,Combined
+CysLENS_2026,4,2133,physchem16__fragment,physchem16__window,0.05250820441,0.07524613221,2.27379278,Singh 2026
+CysLENS_2026,4,2133,physchem16__fragment,physchem16__window_esm,0.05250820441,0.06797937178,1.547116737,Singh 2026
+CysLENS_2026,4,2133,physchem16__fragment,physchem16__window_esm_af,0.05250820441,0.07852789498,2.601969058,Singh 2026
+CysLENS_2026,4,2133,physchem16__window,physchem16__window_esm,0.07524613221,0.06797937178,-0.7266760431,Singh 2026
+CysLENS_2026,4,2133,physchem16__window_esm,physchem16__window_esm_af,0.06797937178,0.07852789498,1.054852321,Singh 2026
+CysLENS_2026,4,2133,physchem16__window,physchem16__window_esm_af,0.07524613221,0.07852789498,0.3281762775,Singh 2026
+CysLENS_2026,4,2133,ecfp4_physchem16__fragment,ecfp4_physchem16__window,0.04828879512,0.06282231599,1.453352086,Singh 2026
+CysLENS_2026,4,2133,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm,0.04828879512,0.06797937178,1.969057665,Singh 2026
+CysLENS_2026,4,2133,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm_af,0.04828879512,0.06633849039,1.804969526,Singh 2026
+CysLENS_2026,4,2133,ecfp4_physchem16__window,ecfp4_physchem16__window_esm,0.06282231599,0.06797937178,0.515705579,Singh 2026
+CysLENS_2026,4,2133,ecfp4_physchem16__window_esm,ecfp4_physchem16__window_esm_af,0.06797937178,0.06633849039,-0.1640881388,Singh 2026
+CysLENS_2026,4,2133,ecfp4_physchem16__window,ecfp4_physchem16__window_esm_af,0.06282231599,0.06633849039,0.3516174402,Singh 2026
+CysLENS_2026,4,2133,physchem16__fragment,ecfp4_physchem16__fragment,0.05250820441,0.04828879512,-0.4219409283,Singh 2026
+CysLENS_2026,4,2133,physchem16__window,ecfp4_physchem16__window,0.07524613221,0.06282231599,-1.242381622,Singh 2026
+CysLENS_2026,4,2133,physchem16__window_esm,ecfp4_physchem16__window_esm,0.06797937178,0.06797937178,0,Singh 2026
+CysLENS_2026,4,2133,physchem16__window_esm_af,ecfp4_physchem16__window_esm_af,0.07852789498,0.06633849039,-1.218940459,Singh 2026
+Gygi2021,4,4900,physchem16__fragment,physchem16__window,0.07857142857,0.07551020408,-0.306122449,Kuljanin 2021
+Gygi2021,4,4900,physchem16__fragment,physchem16__window_esm,0.07857142857,0.07734693878,-0.1224489796,Kuljanin 2021
+Gygi2021,4,4900,physchem16__fragment,physchem16__window_esm_af,0.07857142857,0.07632653061,-0.2244897959,Kuljanin 2021
+Gygi2021,4,4900,physchem16__window,physchem16__window_esm,0.07551020408,0.07734693878,0.1836734694,Kuljanin 2021
+Gygi2021,4,4900,physchem16__window_esm,physchem16__window_esm_af,0.07734693878,0.07632653061,-0.1020408163,Kuljanin 2021
+Gygi2021,4,4900,physchem16__window,physchem16__window_esm_af,0.07551020408,0.07632653061,0.08163265306,Kuljanin 2021
+Gygi2021,4,4900,ecfp4_physchem16__fragment,ecfp4_physchem16__window,0.0793877551,0.0787755102,-0.0612244898,Kuljanin 2021
+Gygi2021,4,4900,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm,0.0793877551,0.0787755102,-0.0612244898,Kuljanin 2021
+Gygi2021,4,4900,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm_af,0.0793877551,0.07367346939,-0.5714285714,Kuljanin 2021
+Gygi2021,4,4900,ecfp4_physchem16__window,ecfp4_physchem16__window_esm,0.0787755102,0.0787755102,0,Kuljanin 2021
+Gygi2021,4,4900,ecfp4_physchem16__window_esm,ecfp4_physchem16__window_esm_af,0.0787755102,0.07367346939,-0.5102040816,Kuljanin 2021
+Gygi2021,4,4900,ecfp4_physchem16__window,ecfp4_physchem16__window_esm_af,0.0787755102,0.07367346939,-0.5102040816,Kuljanin 2021
+Gygi2021,4,4900,physchem16__fragment,ecfp4_physchem16__fragment,0.07857142857,0.0793877551,0.08163265306,Kuljanin 2021
+Gygi2021,4,4900,physchem16__window,ecfp4_physchem16__window,0.07551020408,0.0787755102,0.3265306122,Kuljanin 2021
+Gygi2021,4,4900,physchem16__window_esm,ecfp4_physchem16__window_esm,0.07734693878,0.0787755102,0.1428571429,Kuljanin 2021
+Gygi2021,4,4900,physchem16__window_esm_af,ecfp4_physchem16__window_esm_af,0.07632653061,0.07367346939,-0.2653061224,Kuljanin 2021
+Gygi2024,4,1634,physchem16__fragment,physchem16__window,0.04834761322,0.04773561812,-0.0611995104,Yang 2024
+Gygi2024,4,1634,physchem16__fragment,physchem16__window_esm,0.04834761322,0.04895960832,0.0611995104,Yang 2024
+Gygi2024,4,1634,physchem16__fragment,physchem16__window_esm_af,0.04834761322,0.04834761322,0,Yang 2024
+Gygi2024,4,1634,physchem16__window,physchem16__window_esm,0.04773561812,0.04895960832,0.1223990208,Yang 2024
+Gygi2024,4,1634,physchem16__window_esm,physchem16__window_esm_af,0.04895960832,0.04834761322,-0.0611995104,Yang 2024
+Gygi2024,4,1634,physchem16__window,physchem16__window_esm_af,0.04773561812,0.04834761322,0.0611995104,Yang 2024
+Gygi2024,4,1634,ecfp4_physchem16__fragment,ecfp4_physchem16__window,0.05140758874,0.05079559364,-0.0611995104,Yang 2024
+Gygi2024,4,1634,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm,0.05140758874,0.05201958384,0.0611995104,Yang 2024
+Gygi2024,4,1634,ecfp4_physchem16__fragment,ecfp4_physchem16__window_esm_af,0.05140758874,0.05263157895,0.1223990208,Yang 2024
+Gygi2024,4,1634,ecfp4_physchem16__window,ecfp4_physchem16__window_esm,0.05079559364,0.05201958384,0.1223990208,Yang 2024
+Gygi2024,4,1634,ecfp4_physchem16__window_esm,ecfp4_physchem16__window_esm_af,0.05201958384,0.05263157895,0.0611995104,Yang 2024
+Gygi2024,4,1634,ecfp4_physchem16__window,ecfp4_physchem16__window_esm_af,0.05079559364,0.05263157895,0.1835985312,Yang 2024
+Gygi2024,4,1634,physchem16__fragment,ecfp4_physchem16__fragment,0.04834761322,0.05140758874,0.305997552,Yang 2024
+Gygi2024,4,1634,physchem16__window,ecfp4_physchem16__window,0.04773561812,0.05079559364,0.305997552,Yang 2024
+Gygi2024,4,1634,physchem16__window_esm,ecfp4_physchem16__window_esm,0.04895960832,0.05201958384,0.305997552,Yang 2024
+Gygi2024,4,1634,physchem16__window_esm_af,ecfp4_physchem16__window_esm_af,0.04834761322,0.05263157895,0.4283965728,Yang 2024

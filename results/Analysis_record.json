@@ -1,0 +1,472 @@
+{
+  "scope": "Selected run metadata. The manifest links are SHA-256 digests of the original files, before omission of local paths. The two development code digests omit the TASK setting as in the original programs.",
+  "fragment_benchmark": {
+    "code_sha256": "728f0f04e32c2a453780b1dd4dfa458d851542100fe06bcbbc79431eec196614",
+    "input_sha256": {
+      "uniprotkb_proteome_UP000005640_AND_revi_2026_11_23_with_isoforms.fasta": "d0100c8da86ebcb4d0d05417c34c14d835f87ea87bdf1eaf18003af366ef9b33",
+      "compounds.csv": "4b97fc72a1b161294d97c3e4332a38509bf5a19c72167e4bed43ada0642a5389",
+      "site_annotations.csv.gz": "6e8350fb58586cca28f3955fb39348121501676c4442b524a16207007ee8185e",
+      "ml_condition_training.csv.gz": "2dc9af7b9a4f1e8bcdab76f04065f798726a0fe6af7973195d1caf124cd80e13"
+    },
+    "versions": {
+      "numpy": "2.5.4",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rdkit": "2026.9.1",
+      "lightgbm": "4.7.0",
+      "molfeat": "1.0.0",
+      "datamol": "0.13.0"
+    },
+    "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "reference_versions": {
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.4",
+      "pandas": "3.1.1",
+      "rdkit": "2026.9.1",
+      "scipy": "1.18.1",
+      "lightgbm": "4.7.0"
+    },
+    "jobs": 8,
+    "folds": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "split_audit_sha256": "59e655b75fa77810d570f822cf1eb89ae3fd338bdd7662fb759e294300d989b4",
+    "reference_config": {
+      "radius": 10,
+      "low": 1.2,
+      "high": 4.0,
+      "max_train": 0,
+      "epochs": 12,
+      "folds": 5,
+      "seed": 314,
+      "jobs": 2,
+      "methods": "lightgbm",
+      "arms": "chem_context,site_context,full",
+      "splits": "scaffold",
+      "clusters": null,
+      "esm": null,
+      "esm_dim": 64,
+      "final_arm": null,
+      "final_method": "lightgbm"
+    },
+    "fingerprints": {
+      "ecfp4": {
+        "method": "ecfp",
+        "length": 2048,
+        "radius": 2,
+        "includeChirality": true
+      },
+      "ecfp4_count": {
+        "method": "ecfp-count",
+        "length": 2048,
+        "radius": 2,
+        "includeChirality": true
+      },
+      "ecfp6": {
+        "method": "ecfp",
+        "length": 2048,
+        "radius": 3,
+        "includeChirality": true
+      },
+      "fcfp4": {
+        "method": "fcfp",
+        "length": 2048,
+        "radius": 2,
+        "includeChirality": true
+      },
+      "ecfp4_achiral": {
+        "method": "ecfp",
+        "length": 2048,
+        "radius": 2,
+        "includeChirality": false
+      },
+      "rdkit_path4": {
+        "method": "rdkit",
+        "length": 2048,
+        "maxPath": 4,
+        "numBitsPerFeature": 1
+      },
+      "atom_pair5": {
+        "method": "atompair",
+        "length": 2048,
+        "maxDistance": 5,
+        "includeChirality": true,
+        "countSimulation": false
+      },
+      "maccs": {
+        "method": "maccs"
+      }
+    },
+    "physchem16": [
+      "MolWt",
+      "MolLogP",
+      "MolMR",
+      "TPSA",
+      "LabuteASA",
+      "NumHDonors",
+      "NumHAcceptors",
+      "NumRotatableBonds",
+      "HeavyAtomCount",
+      "NumHeteroatoms",
+      "FractionCSP3",
+      "RingCount",
+      "NumAromaticRings",
+      "NumAliphaticRings",
+      "NumSaturatedRings",
+      "NHOHCount"
+    ],
+    "arms": [
+      "ecfp4",
+      "ecfp4_count",
+      "ecfp6",
+      "fcfp4",
+      "ecfp4_achiral",
+      "rdkit_path4",
+      "atom_pair5",
+      "maccs",
+      "physchem16",
+      "ecfp4_physchem16"
+    ],
+    "bootstrap_reps": 1000,
+    "bootstrap_seed": 314
+  },
+  "site_benchmark": {
+    "code_sha256": "98666737dfbe0e577a0af9b1a1e81923b54dc929fb835e817eac72f0b4d082a1",
+    "input_sha256": {
+      "uniprotkb_proteome_UP000005640_AND_revi_2026_11_23_with_isoforms.fasta": "d0100c8da86ebcb4d0d05417c34c14d835f87ea87bdf1eaf18003af366ef9b33",
+      "compounds.csv": "4b97fc72a1b161294d97c3e4332a38509bf5a19c72167e4bed43ada0642a5389",
+      "site_annotations.csv.gz": "6e8350fb58586cca28f3955fb39348121501676c4442b524a16207007ee8185e",
+      "ml_condition_training.csv.gz": "2dc9af7b9a4f1e8bcdab76f04065f798726a0fe6af7973195d1caf124cd80e13"
+    },
+    "versions": {
+      "numpy": "2.5.4",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "rdkit": "2026.9.1",
+      "lightgbm": "4.7.0",
+      "molfeat": "1.0.0",
+      "datamol": "0.13.0"
+    },
+    "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "reference_versions": {
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.4",
+      "pandas": "3.1.1",
+      "rdkit": "2026.9.1",
+      "scipy": "1.18.1",
+      "lightgbm": "4.7.0"
+    },
+    "jobs": 8,
+    "folds": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "split_audit_sha256": "59e655b75fa77810d570f822cf1eb89ae3fd338bdd7662fb759e294300d989b4",
+    "reference_config": {
+      "radius": 10,
+      "low": 1.2,
+      "high": 4.0,
+      "max_train": 0,
+      "epochs": 12,
+      "folds": 5,
+      "seed": 314,
+      "jobs": 2,
+      "methods": "lightgbm",
+      "arms": "chem_context,site_context,full",
+      "splits": "scaffold",
+      "clusters": null,
+      "esm": null,
+      "esm_dim": 64,
+      "final_arm": null,
+      "final_method": "lightgbm"
+    },
+    "fingerprints": {
+      "ecfp4": {
+        "method": "ecfp",
+        "length": 2048,
+        "radius": 2,
+        "includeChirality": true
+      },
+      "ecfp4_count": {
+        "method": "ecfp-count",
+        "length": 2048,
+        "radius": 2,
+        "includeChirality": true
+      },
+      "ecfp6": {
+        "method": "ecfp",
+        "length": 2048,
+        "radius": 3,
+        "includeChirality": true
+      },
+      "fcfp4": {
+        "method": "fcfp",
+        "length": 2048,
+        "radius": 2,
+        "includeChirality": true
+      },
+      "ecfp4_achiral": {
+        "method": "ecfp",
+        "length": 2048,
+        "radius": 2,
+        "includeChirality": false
+      },
+      "rdkit_path4": {
+        "method": "rdkit",
+        "length": 2048,
+        "maxPath": 4,
+        "numBitsPerFeature": 1
+      },
+      "atom_pair5": {
+        "method": "atompair",
+        "length": 2048,
+        "maxDistance": 5,
+        "includeChirality": true,
+        "countSimulation": false
+      },
+      "maccs": {
+        "method": "maccs"
+      }
+    },
+    "physchem16": [
+      "MolWt",
+      "MolLogP",
+      "MolMR",
+      "TPSA",
+      "LabuteASA",
+      "NumHDonors",
+      "NumHAcceptors",
+      "NumRotatableBonds",
+      "HeavyAtomCount",
+      "NumHeteroatoms",
+      "FractionCSP3",
+      "RingCount",
+      "NumAromaticRings",
+      "NumAliphaticRings",
+      "NumSaturatedRings",
+      "NHOHCount"
+    ],
+    "arms": [
+      "physchem16__fragment",
+      "physchem16__window",
+      "physchem16__window_esm",
+      "physchem16__window_esm_af",
+      "ecfp4_physchem16__fragment",
+      "ecfp4_physchem16__window",
+      "ecfp4_physchem16__window_esm",
+      "ecfp4_physchem16__window_esm_af"
+    ],
+    "bootstrap_reps": 1000,
+    "bootstrap_seed": 314,
+    "esm_sha256": "a0e41bbbaf99ba2699afd5c0628a4e2581a57ffc6bd356a403813f1e2af9adbc",
+    "af_sha256": "4800ac0b33b6791863bb811589577ceaf53116de4490a102d900ffaefacd5054",
+    "previous_sha256": "95cc864cf2af888c60a90d7dbfcca7473293880884b0b5f04b34bc2262a66397",
+    "projection_dim": 64,
+    "projection_seed": 314,
+    "site_cache": {
+      "checkpoint": "esm2_t33_650M_UR50D",
+      "layer": 33,
+      "esm_width": 1280,
+      "af_spec": {
+        "mdtraj": "1.11.2",
+        "release": 6,
+        "schema": "af_cys_v1"
+      },
+      "af_mapped": 54619,
+      "validated_sites": 60632
+    },
+    "alignment": "7972c4ace4bc2c76d48396d84518311f696bf0187328df0c97bea0532a1cf34a",
+    "window_sources": [
+      {
+        "fold": "0",
+        "rows": 5715707,
+        "hits": 4318,
+        "matched_ids": true,
+        "shared_scaffolds": 0,
+        "physchem16_sha256": "51e5e8717879409dba6c624a8bde6626d1ff15149af3d76c1a99ba88ac21d190",
+        "ecfp4_physchem16_sha256": "fcc484a16efb0218eddefdf6a37dc949c147452a2d853e899c91bcc91bb9afcd"
+      },
+      {
+        "fold": "1",
+        "rows": 5726037,
+        "hits": 3368,
+        "matched_ids": true,
+        "shared_scaffolds": 0,
+        "physchem16_sha256": "9b2b8ce76fd3dc1275d7689c771329840eddc866dc31ceb3ef7f9bb60ed633e6",
+        "ecfp4_physchem16_sha256": "2650ac99d01999a88099e1a338f9570d2ddc9925bcb4c492fda23d17b3b03c68"
+      },
+      {
+        "fold": "2",
+        "rows": 5726560,
+        "hits": 3826,
+        "matched_ids": true,
+        "shared_scaffolds": 0,
+        "physchem16_sha256": "e659b9a9c064295995727723b5c5c24bfcd288deaa6fba57ccc04a5a3370cd7a",
+        "ecfp4_physchem16_sha256": "d73d0b924d1353f118f9b2ddfb067b5c603bef5c46f3f94411ead03c5e492982"
+      },
+      {
+        "fold": "3",
+        "rows": 5721138,
+        "hits": 5545,
+        "matched_ids": true,
+        "shared_scaffolds": 0,
+        "physchem16_sha256": "d66abba7337dd75a8d1152e73f0cb5df2443711b3755a9cd7c852d9fbaa36d19",
+        "ecfp4_physchem16_sha256": "e2b6a57a853f88463a9305cbaa57ebb711ebfb040d56eecbe58670d141d45eb2"
+      },
+      {
+        "fold": "4",
+        "rows": 5723876,
+        "hits": 4400,
+        "matched_ids": true,
+        "shared_scaffolds": 0,
+        "physchem16_sha256": "b0e5b825822e8910611cfaa42d71ca8c306ae50e4cf697fbeb7681d5c94a3532",
+        "ecfp4_physchem16_sha256": "6911f8542ba6227b452f5d5ac79373b10a019dca9f1efd996f4cc046a803a7b8"
+      }
+    ]
+  },
+  "pair_challenges": {
+    "arms": [
+      "ecfp4__window",
+      "ecfp4_count__window",
+      "ecfp6__window",
+      "fcfp4__window",
+      "ecfp4_achiral__window",
+      "rdkit_path4__window",
+      "atom_pair5__window",
+      "maccs__window",
+      "physchem16__window",
+      "ecfp4_physchem16__window",
+      "physchem16__fragment",
+      "physchem16__window_esm",
+      "physchem16__window_esm_af",
+      "ecfp4_physchem16__fragment",
+      "ecfp4_physchem16__window_esm",
+      "ecfp4_physchem16__window_esm_af",
+      "archive__full_af",
+      "archive__esm_replace_window",
+      "archive__esm",
+      "archive__esm_af",
+      "archive__esm_af_coverage"
+    ],
+    "reps": 1000,
+    "seed": 314,
+    "alignment": "7972c4ace4bc2c76d48396d84518311f696bf0187328df0c97bea0532a1cf34a",
+    "step1": "78f02d04dcd1377eab24cc35442f45ae6562418d9ae7daad61f861f3d10bc7df",
+    "aliases": "aa8e0b96381365f68b1284e0ea4819c2ba123f445555c1e8cbdd67e53c37f0eb",
+    "code": "4a40228f1bb2147937b77578fb7b13403722d287e2e3b765acbdf36cca321de2",
+    "core": "d9690e39509526d533e59d9d2a38994749c1ab51894469c80cb5f76214b7b057"
+  },
+  "external": {
+    "plan": {
+      "step1": "78f02d04dcd1377eab24cc35442f45ae6562418d9ae7daad61f861f3d10bc7df",
+      "alignment": "7972c4ace4bc2c76d48396d84518311f696bf0187328df0c97bea0532a1cf34a",
+      "seed": 314,
+      "arms": [
+        "physchem16__fragment",
+        "physchem16__window",
+        "physchem16__window_esm",
+        "ecfp4_physchem16__fragment",
+        "ecfp4_physchem16__window",
+        "ecfp4_physchem16__window_esm"
+      ],
+      "jobs": 8,
+      "primary": "physchem16__window_esm",
+      "endpoint": "y_strict",
+      "panel": "known_pair_disjoint",
+      "metric": "Success@5",
+      "minimum_candidates": 25,
+      "bootstrap_seed": 314,
+      "bootstrap_draws": 1000,
+      "low": 1.2,
+      "high": 4.0,
+      "radius": 10,
+      "esm": "a0e41bbbaf99ba2699afd5c0628a4e2581a57ffc6bd356a403813f1e2af9adbc",
+      "inputs": {
+        "uniprotkb_proteome_UP000005640_AND_revi_2026_11_23_with_isoforms.fasta": "d0100c8da86ebcb4d0d05417c34c14d835f87ea87bdf1eaf18003af366ef9b33",
+        "compounds.csv": "4b97fc72a1b161294d97c3e4332a38509bf5a19c72167e4bed43ada0642a5389",
+        "site_annotations.csv.gz": "6e8350fb58586cca28f3955fb39348121501676c4442b524a16207007ee8185e",
+        "ml_condition_training.csv.gz": "2dc9af7b9a4f1e8bcdab76f04065f798726a0fe6af7973195d1caf124cd80e13"
+      },
+      "code": "d105f5daa49050490bcd8ab1fc392a089a0b36346b034f0cf29410da401c895a",
+      "core": "d9690e39509526d533e59d9d2a38994749c1ab51894469c80cb5f76214b7b057",
+      "versions": {
+        "numpy": "2.5.4",
+        "pandas": "3.1.1",
+        "scipy": "1.18.1",
+        "scikit-learn": "1.9.1",
+        "rdkit": "2026.9.1",
+        "lightgbm": "4.7.0",
+        "molfeat": "1.0.0",
+        "datamol": "0.13.0"
+      }
+    },
+    "model_hashes": {
+      "plan.json": "5fc67ffd074b7b775b619b210a7ad6259a13b9819eeacf1db160742e10cc1b99",
+      "categories.json": "28f5051c4b17b0fcbc45f6e7fc5f931296afa0a220ecf46e085c0b465249bf20",
+      "known_features.npz": "a838373ec944635e324304cafab7c1711241e10e78f12ac857bd34c12ed8acaf",
+      "known_sites.csv": "ad4e091db6f1cc15de01462d15b69490e63463f339dea93a95cfcd6b05c92f0c",
+      "cohort.json": "5f97a32b0f8ddc10fc1db78e6be3d58e61da9218eaae62a45e7eaab9693d4393",
+      "physchem16__fragment.txt": "be2794af5d92c6d799eb6ed235d64d0354c7dfaef5cb9ccb9922e3a1c77d2466",
+      "physchem16__fragment.json": "d4ac2ecff9033d095511af7ddbd8969c832fd7074e3f27439fb91f28f8422e80",
+      "physchem16__window.txt": "e26882407b6871083c263c0156166822ca31a0507dc36eddc1c8381b5bc48f1e",
+      "physchem16__window.json": "d307c138763eb7333cbb3031556f1da77673a38be5ffe12a78c39bcc18abad94",
+      "physchem16__window_esm.txt": "e4eab5089247cfb5f57530009f8e47aa0b1104d2e0b7889e14b45bb9f0ea01aa",
+      "physchem16__window_esm.json": "743e9489292397ee191197ecc1bfee745d3912237ca25c57ac4f790fe322b891",
+      "ecfp4_physchem16__fragment.txt": "0777aae860d850853a3025a65591a2a519a1b0d6253c31b1ef2e6f56a8a0800e",
+      "ecfp4_physchem16__fragment.json": "9d8c17dfaef4d5d1b5c5de144592ca2576295addbb1f66b0485edb9c4b3d6898",
+      "ecfp4_physchem16__window.txt": "562f8520b804cb39d6ffdd9ff42f1f8b1592dd4ef8e50712150c7c6718f15ea8",
+      "ecfp4_physchem16__window.json": "d3bc363f6ee436ae8f3c5437ff4563147a9663e12ad771b6762931d03392ceeb",
+      "ecfp4_physchem16__window_esm.txt": "9b83822247b6302d643c0c846df812b54940a7ff46f3ecf4f06d1f9132b384fe",
+      "ecfp4_physchem16__window_esm.json": "a4bf8b2885ffe397c7bb496a60184245d7a28f038b274cd4f7274cf8b8c12241"
+    },
+    "extraction": {
+      "counts": {
+        "hit_rows": 836,
+        "single_site_rows": 832,
+        "strong_single_site_rows": 105,
+        "screened_compounds": 80,
+        "HEK293T:matched_reported_hit": 410,
+        "HEK293T:pride_fragments": 80,
+        "HEK293T:pride_rows": 2488559,
+        "HEK293T:qc_measurements_before_peptide_selection": 1031057,
+        "HEK293T:reported_hit_but_reconstructed_not_hit": 0,
+        "HEK293T:selected_measurements": 1031057,
+        "HEK293T:y_paper_threshold_0": 960400,
+        "HEK293T:y_paper_threshold_1": 410,
+        "HEK293T:y_strict_0": 960400,
+        "HEK293T:y_strict_1": 46,
+        "Jurkat:matched_reported_hit": 361,
+        "Jurkat:pride_fragments": 80,
+        "Jurkat:pride_rows": 2385440,
+        "Jurkat:qc_measurements_before_peptide_selection": 780462,
+        "Jurkat:reported_hit_but_reconstructed_not_hit": 0,
+        "Jurkat:selected_measurements": 780462,
+        "Jurkat:y_paper_threshold_0": 709953,
+        "Jurkat:y_paper_threshold_1": 361,
+        "Jurkat:y_strict_0": 709953,
+        "Jurkat:y_strict_1": 57
+      },
+      "measured_sha256": "eaf79ffdda85497f717e59f7d20577d2e626ea10c7207adf7115ad417028988e",
+      "assay": "HT-LFQ lysate; HEK293T and Jurkat; 50 uM, 60 min",
+      "allow_partial": false,
+      "files": {
+        "41467_2024_55057_MOESM3_ESM.xlsx": "6c95fdef9af401fa952e993954c63314e5a473fdbc63fa9e2f04a6c1b48e18aa",
+        "41467_2024_55057_MOESM6_ESM.xlsx": "63d63ca9c78b8e9197724b0a8dd715876094ff0fafe6348d203e1a1e3eac4706",
+        "ELB00105_peptide_intensities.csv": "5b113c52cfdd0eeb47859a7c0f8920a1921cbfd5ad9a5ee03e945850c7f33312",
+        "ELB00106_peptide_intensities.csv": "ae63573914f3ba9827c472c16408977058014746529b2ea71bde77fcddb1ac72"
+      }
+    },
+    "compound_map": "2c1dd741a779d77541f072efce59e356c18805d4f4e1c25ff2cb40406990992d",
+    "source": "eaf79ffdda85497f717e59f7d20577d2e626ea10c7207adf7115ad417028988e",
+    "scored_rows": 162225
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "2021": {
+    "table5": "inputs/2021/41587_2020_778_MOESM7_ESM.xlsx",
+    "table6": "inputs/2021/41587_2020_778_MOESM8_ESM.xlsx",
+    "table7": "inputs/2021/41587_2020_778_MOESM9_ESM.xlsx",
+    "table8": "inputs/2021/41587_2020_778_MOESM10_ESM.xlsx"
+  },
+  "2024": {
+    "tableS2": "inputs/2024/mmc3.xlsx"
+  },
+  "cyslens": {
+    "extracted_dir": "",
+    "table2": "inputs/cyslens/Table2.xlsx",
+    "table3": "inputs/cyslens/Table3.csv",
+    "sheet2": "table2",
+    "sheet3": "table3"
+  },
+  "output_root": "work/prepare"
+}

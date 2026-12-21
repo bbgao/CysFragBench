@@ -1,0 +1,15 @@
+# Direct analysis dependencies. See docs/REPRODUCE.md for the original platform.
+-r requirements-results.txt
+numpy==2.5.4
+pandas==3.1.1
+scipy==1.18.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+rdkit==2026.9.1
+molfeat==1.0.0
+datamol==0.13.0
+mdtraj==1.11.2
+fair-esm==2.0.0
+torch==2.11.0
+openpyxl>=3.1.5,<4
+requests>=2.32,<3
