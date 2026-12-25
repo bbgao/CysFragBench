@@ -1,0 +1,67 @@
+{
+  "input_sha256": {
+    "uniprotkb_proteome_UP000005640_AND_revi_2026_11_23_with_isoforms.fasta": "d0100c8da86ebcb4d0d05417c34c14d835f87ea87bdf1eaf18003af366ef9b33",
+    "compounds.csv": "4b97fc72a1b161294d97c3e4332a38509bf5a19c72167e4bed43ada0642a5389",
+    "site_annotations.csv.gz": "6e8350fb58586cca28f3955fb39348121501676c4442b524a16207007ee8185e",
+    "ml_condition_training.csv.gz": "2dc9af7b9a4f1e8bcdab76f04065f798726a0fe6af7973195d1caf124cd80e13"
+  },
+  "esm_sha256": "a0e41bbbaf99ba2699afd5c0628a4e2581a57ffc6bd356a403813f1e2af9adbc",
+  "alignment": "7972c4ace4bc2c76d48396d84518311f696bf0187328df0c97bea0532a1cf34a",
+  "window_sources": [
+    {
+      "fold": "0",
+      "rows": 5715707,
+      "hits": 4318,
+      "matched_ids": true,
+      "shared_scaffolds": 0,
+      "physchem16_sha256": "51e5e8717879409dba6c624a8bde6626d1ff15149af3d76c1a99ba88ac21d190",
+      "ecfp4_physchem16_sha256": "fcc484a16efb0218eddefdf6a37dc949c147452a2d853e899c91bcc91bb9afcd"
+    },
+    {
+      "fold": "1",
+      "rows": 5726037,
+      "hits": 3368,
+      "matched_ids": true,
+      "shared_scaffolds": 0,
+      "physchem16_sha256": "9b2b8ce76fd3dc1275d7689c771329840eddc866dc31ceb3ef7f9bb60ed633e6",
+      "ecfp4_physchem16_sha256": "2650ac99d01999a88099e1a338f9570d2ddc9925bcb4c492fda23d17b3b03c68"
+    },
+    {
+      "fold": "2",
+      "rows": 5726560,
+      "hits": 3826,
+      "matched_ids": true,
+      "shared_scaffolds": 0,
+      "physchem16_sha256": "e659b9a9c064295995727723b5c5c24bfcd288deaa6fba57ccc04a5a3370cd7a",
+      "ecfp4_physchem16_sha256": "d73d0b924d1353f118f9b2ddfb067b5c603bef5c46f3f94411ead03c5e492982"
+    },
+    {
+      "fold": "3",
+      "rows": 5721138,
+      "hits": 5545,
+      "matched_ids": true,
+      "shared_scaffolds": 0,
+      "physchem16_sha256": "d66abba7337dd75a8d1152e73f0cb5df2443711b3755a9cd7c852d9fbaa36d19",
+      "ecfp4_physchem16_sha256": "e2b6a57a853f88463a9305cbaa57ebb711ebfb040d56eecbe58670d141d45eb2"
+    },
+    {
+      "fold": "4",
+      "rows": 5723876,
+      "hits": 4400,
+      "matched_ids": true,
+      "shared_scaffolds": 0,
+      "physchem16_sha256": "b0e5b825822e8910611cfaa42d71ca8c306ae50e4cf697fbeb7681d5c94a3532",
+      "ecfp4_physchem16_sha256": "6911f8542ba6227b452f5d5ac79373b10a019dca9f1efd996f4cc046a803a7b8"
+    }
+  ],
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "rdkit": "2026.9.1",
+    "lightgbm": "4.7.0",
+    "molfeat": "1.0.0",
+    "datamol": "0.13.0"
+  }
+}

@@ -32,3 +32,6 @@ __pycache__/
 .pytest_cache/
 .env*
 .DS_Store
+
+!benchmark/*.csv
+!results/v5/*.csv

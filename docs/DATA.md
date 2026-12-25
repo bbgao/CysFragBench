@@ -58,3 +58,7 @@ After extraction, copy `work/biggs_measured_v2/compound_map_template.csv` to `in
 | ESM-2 | The [fair-esm code](https://github.com/facebookresearch/esm/blob/main/LICENSE) uses MIT. Meta's [650M model card](https://huggingface.co/facebook/esm2_t33_650M_UR50D) lists MIT. | The code uses the original fair-esm checkpoint. No weights are distributed here. |
 
 This repository contains original code and benchmark summaries. An accessible article or download does not automatically grant permission to redistribute every file it references.
+
+## T-cell pair comparison
+
+Use the original Table S6 workbook and the [pair-test instructions](../benchmark/README.md#exploratory-external-pair-test).
