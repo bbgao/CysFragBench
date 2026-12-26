@@ -1,0 +1,19 @@
+# Extract the CysV7 folder into D:/cysteine/CysInteraction_AF/
+# Run these lines one at a time in the Spyder IPython console.
+%cd D:/cysteine/CysInteraction_AF/CysV7
+%run run_v7.py --task selftest
+%run run_v7.py --task status
+%run run_v7.py --task check --jobs 8
+# Continue only after "Check passed".
+%run run_v7.py --task pilot --jobs 8
+# After "Completed pilot", run the complete analysis.
+%run run_v7.py --task all --jobs 8 --repeats 10
+%run read_results.py
+
+# Alternatively, these tasks can run separately in place of "all".
+# %run run_v7.py --task measured --jobs 8
+# %run run_v7.py --task threshold --jobs 8
+# %run run_v7.py --task warhead --jobs 8
+# %run run_v7.py --task series --jobs 8
+# %run run_v7.py --task shuffle --jobs 8 --repeats 10
+# The script updates D:/cysteine/CysInteraction_AF/review_v7/v7_summary.zip after each task.

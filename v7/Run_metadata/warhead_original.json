@@ -1,0 +1,19 @@
+{
+  "arms": [
+    "D",
+    "DWE"
+  ],
+  "files": {
+    "paired": "89b2f8309a641a7c9afb2d2ac71e9fcabe8cbd6731f8302d1d6d04264bbb434a"
+  },
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "preview": false,
+  "reps": 1000,
+  "task": "warhead"
+}

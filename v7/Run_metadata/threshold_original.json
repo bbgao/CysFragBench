@@ -1,0 +1,22 @@
+{
+  "arms": [
+    "D",
+    "DWE",
+    "B_D",
+    "B_DWE"
+  ],
+  "files": {
+    "coverage": "ce6b340f71021f6b7a28dc56039bfd2004bd4bc2edb85ed3a5a49ac234e796ad",
+    "paired": "3175b3a39809559d96d058f2ff8194ce85d03c572fc62dc46812b9ec08a320f9"
+  },
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "preview": false,
+  "reps": 1000,
+  "task": "threshold"
+}

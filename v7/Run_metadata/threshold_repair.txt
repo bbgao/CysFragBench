@@ -1,0 +1,2 @@
+Train/evaluate CR cutoffs A 4/4, B 4/2, C 2/4, D 2/2. All 5 folds and score hashes verified. Unaffected estimates agree. Cell C passes direct check. Original paired SHA256 3175b3a39809559d96d058f2ff8194ce85d03c572fc62dc46812b9ec08a320f9
+Corrected paired SHA256 f7a2d1f618f4b8f93f51b3e5a2f8071996833ea2aaeb5f5b7c5e6a4d5a8019a5

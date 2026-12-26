@@ -1,0 +1,31 @@
+{
+  "files": [
+    "d0100c8da86ebcb4d0d05417c34c14d835f87ea87bdf1eaf18003af366ef9b33",
+    "a0e41bbbaf99ba2699afd5c0628a4e2581a57ffc6bd356a403813f1e2af9adbc",
+    "4b97fc72a1b161294d97c3e4332a38509bf5a19c72167e4bed43ada0642a5389",
+    "6e8350fb58586cca28f3955fb39348121501676c4442b524a16207007ee8185e",
+    "2dc9af7b9a4f1e8bcdab76f04065f798726a0fe6af7973195d1caf124cd80e13"
+  ],
+  "jobs": 16,
+  "preview": false,
+  "registry": "8115c83b16a4020b67403a692b6b9db82f5e4e89c63505ef9e5636107f57a0e3",
+  "source": {
+    "anchors.csv": "e8ab76580e0077f325053fa9350188144a0f5811aebfefc2babf45820af1f741",
+    "cr2_audit.py": "6bb4efd6492b1bf12c84ab12f0c9b8b298f8ddf892b85c80eae7ba09600558c7",
+    "expected.json": "06b94b6c05eba6095528b8e52a4af6cc691c59af10de4eb514364d94855c0e39",
+    "expected_folds.csv": "ab54d1c1d8c005ec10b5b222feaa34b63715c4f6a81809706f4315b992b25633",
+    "report7.py": "ff3223feba7e92af49987d0f6e5265792c259b04528a008088925cd9c96451ae",
+    "revision_core.py": "25d140d2550c19217dccdcf14d0f380f30f410bc982cd4358b80f06a156461ec",
+    "revision_data.py": "380c3fb1e6384e4401311b6ff9ab8f098d4ecf1ab79511ad452345ea17c0f54b",
+    "worker7.py": "ceb70bb837b87d8dc04312fe61adbdfb8a7e2002bab18abbe8a6ca5ebe717ba1"
+  },
+  "trees": 300,
+  "versions": {
+    "lightgbm": "4.7.0",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "rdkit": "2026.9.1",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1"
+  }
+}

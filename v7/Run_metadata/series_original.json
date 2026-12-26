@@ -1,0 +1,20 @@
+{
+  "arms": [
+    "D",
+    "DWE"
+  ],
+  "files": {
+    "cumulative": "65acc7ad10610756a7d5a5a6e669e420abf63806cd5b0f5c0cd75e887b0f91ff",
+    "deletions": "40ce078c36f0e5b1699fef515cf57ac768453402cabc35487cc022b1db00e4d7"
+  },
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "preview": false,
+  "reps": 1000,
+  "task": "series"
+}

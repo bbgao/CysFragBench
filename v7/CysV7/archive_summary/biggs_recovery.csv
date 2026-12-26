@@ -1,0 +1,3 @@
+endpoint,groups,hit_groups,hit_proteins,ecfp4_physchem16__fragment,ecfp4_physchem16__window,ecfp4_physchem16__window_esm,physchem16__fragment,physchem16__window,physchem16__window_esm,random_expectation
+y_paper_threshold,1921,22,17,8.0,10.0,11.0,12.0,10.0,9.0,8.62916127
+y_strict,1917,7,4,2.0,7.0,7.0,5.0,3.0,4.0,3.22173592

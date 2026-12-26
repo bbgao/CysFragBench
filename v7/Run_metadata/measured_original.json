@@ -1,0 +1,24 @@
+{
+  "arms": [
+    "D",
+    "DWE",
+    "DW",
+    "DE",
+    "CAT"
+  ],
+  "files": {
+    "coverage": "25a5f37bc7bee21cbafb14a9696f76ba0d60dcbb838df48ac4e53db65087b28f",
+    "folds": "9148e7ca24e9a832448a766f696873f67151c65e0f9fceb0c49391bf5f23fa3d",
+    "paired": "223f26f9191a2308d517909b8353caf4137f5209c98f449d5a293aa76d5045cd"
+  },
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "preview": false,
+  "reps": 1000,
+  "task": "measured"
+}

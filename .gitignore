@@ -35,3 +35,10 @@ __pycache__/
 
 !benchmark/*.csv
 !results/v5/*.csv
+!v7/*.csv
+!v7/Tables/Additional_files/*.csv
+!v7/CysV7/*.csv
+!v7/CysV7/archive_summary/*.csv
+!v7/Run_metadata/*.csv
+/v7/Figures/*.png
+/v7/Figures/*.pdf

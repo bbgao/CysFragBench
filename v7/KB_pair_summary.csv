@@ -1,0 +1,7 @@
+arm,sites,KB02_ranked_first,KB05_ranked_first,ties,balanced_accuracy,KB02_seen_iso,KB02_seen_graph,KB02_seen_scaffold,KB05_seen_iso,KB05_seen_graph,KB05_seen_scaffold
+physchem16__fragment,28,28,0,0,0.5,False,False,True,False,False,False
+physchem16__window,28,28,0,0,0.5,False,False,True,False,False,False
+physchem16__window_esm,28,16,12,0,0.4,False,False,True,False,False,False
+ecfp4_physchem16__fragment,28,28,0,0,0.5,False,False,True,False,False,False
+ecfp4_physchem16__window,28,28,0,0,0.5,False,False,True,False,False,False
+ecfp4_physchem16__window_esm,28,28,0,0,0.5,False,False,True,False,False,False
